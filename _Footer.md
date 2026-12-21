@@ -1,0 +1,1 @@
+[wclf-mcp repository](https://github.com/meyverick/wclf-mcp) · [npm package](https://www.npmjs.com/package/wclf-mcp) · *Engineered through **precision AI orchestration** and **frontier models**, under strict **Human Architectural Direction**.*
